@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-11-29",
+    "weekday": "Sunday",
+    "weather": {
+      "summary": "Clear, dry and bitterly cold in the morning: the coldest start of the season so far, below freezing until about 10am, then a sunny, still afternoon that only just reaches the mid-single digits. A warm-jacket, scarf-and-tights day, with no rain at all",
+      "temp": "About −2°C at 7–8am (feels like about −6°C), still −1.6°C at 9am, about 0°C at 10am, 3°C at noon, a peak of about 5.6°C around 3–4pm (feels like about 2°C), then 3.7°C at 6pm and about 3.5°C through the evening (feels like about 0°C). The overnight low is about −2.6°C",
+      "rain": "0 mm and a 0% chance of rain or snow all day, so no umbrella needed. Clear skies until mid-afternoon, a few clouds after dark, and only a light breeze (up to about 10 km/h, mostly 4–6 km/h). Source: Open-Meteo forecast for Seoul"
+    },
+    "occasion": "Sunday weekend casual: a late brunch, a sunny walk and a cafe afternoon, starting in sub-zero morning air",
+    "clothes": "Cream, blue-grey and chocolate brown. The outer layer is a hip-length cream reversible shearling jacket worn fleece-side out, with a soft collar and chocolate suede trim and buttons, like Hyojin's. Do it up to the collar for the −6°C feels-like morning and open it in the afternoon sun. (Prefer a sleeker look? Turn it suede-side out.) Underneath, wear a soft blue-grey Fair Isle yoke cardigan with a cream-and-navy pattern around the shoulders, buttoned all the way like a sweater. Under that goes a thin cream fine-rib turtleneck, so a cream collar shows at the neck, which is Suzy's layering. For the bottom, a chocolate-brown wool flannel A-line midi skirt that ends at mid-calf, fitted at the waist and easy over the hip, with dark-brown opaque tights (80 denier) for the cold. For the morning, wrap a soft dusty-blue or oatmeal cashmere scarf loosely twice around your neck. Carry a structured dark-chocolate leather shoulder bag. This is the site's first Fair Isle knit and first shearling jacket as the main outer layer, after yesterday's ivory down and grey skirt, Thursday's cream skirt and brown leather jacket, and last Sunday's green cable and duffle coat. Prefer trousers? Swap the skirt for dark-indigo straight jeans and keep everything else.",
+    "jewelry": "Silver-led after yesterday's gold: small polished silver hoops, a slim silver chain bracelet or bangle worn over the cardigan cuff, a steel watch, and one thin gold ring to mix the metals. Skip the necklace, because the turtleneck and the Fair Isle yoke already decorate the neckline. If you want one, choose a very fine short silver chain worn over the turtleneck.",
+    "shoes": "Flat mushroom-taupe suede ankle boots, ideally shearling- or fleece-lined for the sub-zero morning, worn over the dark-brown tights. Dark-brown suede lace-up flat boots work too. It's dry all day, so suede is safe. No heels.",
+    "hair": "Long, soft, loose waves with a side part, like Hyojin's still from 'The People Upstairs'. Let a few face-framing pieces fall forward and tuck the rest behind your shoulders. When the scarf goes on, pull the hair out over the scarf so it frames the cream collar instead of getting flattened. A light leave-in or anti-static spray helps with dry, cold air and wool.",
+    "note": "This is a cosy, quietly preppy Sunday outfit: cream shearling, a blue-grey Fair Isle and a brown midi skirt look warm and grown-up rather than sporty. Keep the Fair Isle muted, in grey-blue, cream and navy, not a bright multicolour one like Suzy's backstage sweater. The cream turtleneck collar and the shearling collar keep cream near your face. At 170cm, the hip-length jacket over a mid-calf skirt with tonal brown tights and boots makes one long, unbroken line. Wear the cardigan buttoned and smooth, not slouchy. The morning feels like −6°C, so start with the scarf and the jacket done up. By 3pm it's a sunny 5°C, and the jacket can hang open over the knit.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-11-29/suzy-1.jpg",
+        "caption": "Mirror selfie in a blue-grey wool Fair Isle yoke cardigan with a cream-and-navy patterned yoke, buttoned up like a sweater, with a lace collar peeking out and long loose waves (her Instagram @skuukzky, via Cosmopolitan Korea article 1891418, Nov 2025). This is today's knit, in the exact blue-grey and cream colours. Swap the lace collar for a thin cream turtleneck in the cold"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-11-29/suzy-2.jpg",
+        "caption": "Backstage close-up of a chunky Fair Isle crewneck over a cream high-neck turtleneck, with a few loose strands framing her face (her Instagram @skuukzky, via the same Cosmopolitan Korea article 1891418, Nov 2025). This shows the layering trick, with the cream collar showing above the patterned knit. Her sweater is louder than you need, so choose a muted blue-grey version"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-11-29/hyojin-1.jpg",
+        "caption": "Cream reversible shearling jacket worn fleece-side out, with a soft collar and chocolate suede trim and buttons, over a dark-brown skirt, with soft side-parted waves (depound 2025 Winter campaign, the 'Hyojin mustang', via TN News article 256166, Nov 2025). Today's jacket, plus the cream-over-brown colour story"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-11-29/hyojin-2.jpg",
+        "caption": "Soft sky-blue rib cardigan over a cream fine turtleneck, with long loose waves and face-framing pieces (still from the film 'The People Upstairs', Nov 2025, via X fan post 1986216016112996524). This shows how blue knit and a cream turtleneck light up the face, along with today's hair. Choose a dustier blue-grey than hers"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "weekday": "Saturday",
     "weather": {
