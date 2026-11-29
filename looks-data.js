@@ -1,5 +1,42 @@
 window.ALLISON_LOOKS = [
   {
+    "date": "2026-11-30",
+    "weekday": "Monday",
+    "weather": {
+      "summary": "Partly cloudy, dry and calm, with a cold start and a surprisingly mild afternoon. After two bitter mornings, it's back to classic trench-coat weather by lunchtime, with a big swing of about 11°C between the commute and mid-afternoon",
+      "temp": "About 4–4.5°C at 7–8am (feels like about 2°C), 7°C at 10am, 11.5°C at noon, a peak of about 14°C from 2–4pm (feels like about 13°C), then 12.4°C at 6pm and about 12°C through the evening. Today's low is about 3.4°C (feels like about 0°C around dawn)",
+      "rain": "0 mm and a 0% chance of rain all day, so no umbrella needed. Partly cloudy (about 40–60% cloud), clearing a little in the late afternoon, with light wind only (up to about 10 km/h). Source: Open-Meteo forecast for Seoul"
+    },
+    "occasion": "Monday office / smart casual: a regular workday at the office, with an easy coffee or dinner after work if you like. Not a public holiday",
+    "clothes": "Stone beige, deep wine and mid-blue denim. This is a denim office day under a classic trench. The outer layer is a long stone-beige trench coat that ends below the knee, single- or double-breasted, with the belt tied softly at the waist rather than buckled tight, like Suzy's. Pick a lined or wool-blend trench if you have one, because the morning is only 4°C. Underneath, wear a fitted-but-not-tight fine merino turtleneck in a deep, muted wine or burgundy (choose a soft, dusty shade, not bright red), tucked into high-waisted mid-blue straight-leg jeans. Keep the jeans clean, full length and without rips, with a neat hem that just touches the shoe. Add a slim dark-brown leather belt. Carry a structured burgundy or oxblood leather shoulder bag on a long strap to repeat the turtleneck colour. For the cold commute, add an optional thin oatmeal or cream cashmere scarf, then put it in your bag by lunchtime. Is your office stricter? Swap the jeans for dark-indigo jeans or taupe wool straight trousers. Prefer to skip the wine colour? A cream turtleneck works too, and the bag keeps the accent. This is the first trench-and-denim office look in a while, after last week's grey suit, black and taupe coats, brown leather jacket, ivory down and cream shearling.",
+    "jewelry": "Gold-led after yesterday's silver: small polished gold hoops or gold knot studs, a thin gold chain bracelet worn at the turtleneck cuff, and a gold watch, ideally on a brown leather strap to match the belt. Add one thin silver ring to mix the metals. Skip the necklace, since the turtleneck and the trench collar already frame your face. If you want one, wear a long fine gold chain with a small pendant over the knit.",
+    "shoes": "Dark-brown or burgundy leather penny loafers with thin socks in burgundy or dark brown. It's dry all day, so smooth leather or suede are both fine. For extra warmth on the morning commute, wear flat dark-brown leather ankle boots under the jeans instead. No heels.",
+    "hair": "Long, loose, glossy waves with a soft centre part, like Suzy's at Celine. Let the hair fall over the trench collar and tuck one side behind your ear to show the gold hoop. A little smoothing cream or anti-static spray keeps the waves defined against the wool knit and the scarf.",
+    "note": "This is a quietly preppy Monday outfit: a beige trench, a wine turtleneck and blue jeans are a timeless combination that looks polished without being formal. The wine knit and burgundy bag are the only colour, so everything else stays neutral. At 170cm, a long belted trench over full-length straight jeans makes one long, easy line, and a soft tie at the waist keeps the shape fitted without looking cinched. The morning feels like 2°C, so start with the trench buttoned, the belt tied and the scarf on. By 2pm it's a mild 14°C, and you can wear the trench open with the belt hanging loose.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-11-30/suzy-1.jpg",
+        "caption": "Full-length shot of a long stone-beige trench over mid-blue straight jeans, with a burgundy Celine shoulder bag and long loose waves, outside a Celine store (X fan post 2126533701068611795, 28 Nov 2026). This is today's whole outline: the long trench over full-length jeans"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-11-30/suzy-2.jpg",
+        "caption": "Same Celine day, closer up: the deep wine turtleneck shows at the collar and cuff under the beige trench, with the belt tied softly and the burgundy bag on a long strap (same X post 2126533701068611795, Nov 2026). Today's colour story is wine knit, beige trench and burgundy bag"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-11-30/suzy-3.jpg",
+        "caption": "Three-quarter shot of the same look, showing the softly belted waist, the long collar line and the glossy centre-parted waves falling over the trench (same X post 2126533701068611795, Nov 2026). This is the belt-tie and hair reference"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-11-30/hyojin-1.jpg",
+        "caption": "Beige trench with mid-blue straight jeans on a sunny winter walk with her dog Yoji by the old Seoul city wall (her Instagram, Mar 2024, via Sports Chosun, 10 Mar 2024). This shows the trench and blue jeans worn for the cold, the relaxed way. Swap her headscarf, socks and sneakers for a cream scarf and brown loafers to suit the office"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "weekday": "Sunday",
     "weather": {
