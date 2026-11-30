@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-01",
+    "weekday": "Tuesday",
+    "weather": {
+      "summary": "Sunny to mostly clear, dry and calm: a crisp first day of December. It's coldest at commute time, never really warms up, and turns properly cold after dark",
+      "temp": "About 6–7°C at 7–8am (feels like about 4°C), 7.6°C at 10am, 9°C at noon, a peak of about 9.5°C from 1–3pm (feels like about 6°C), then 6.7°C at 6pm and down to about 4°C by 10pm (feels like about 1°C). The overnight low is about 3°C",
+      "rain": "0 mm of rain all day, so no umbrella needed. Mostly clear skies with only light wind (up to about 7–10 km/h). Source: Open-Meteo forecast for Seoul"
+    },
+    "occasion": "Tuesday office / smart casual: a regular workday at the office. It's polished enough for meetings and works for an easy dinner after work. Not a public holiday",
+    "clothes": "Tonal camel and cream under a black collarless coat. This is Suzy's all-beige look from yesterday's film press conference, adapted for the office. Wear a fitted-but-not-tight camel or honey-beige fine-gauge turtleneck (cotton jersey or fine merino, with long sleeves that just brush the back of your hand), tucked into a high-waisted cream-beige leather (or faux-leather) A-line midi skirt that flares softly below the knee. Plain and matte is best, with no shine and no slit. For the 4–6°C commute, the outer layer is a knee-length black collarless coat in bouclé, tweed or smooth wool, with a round neck and a straight cut, worn buttoned in the morning and open in the afternoon. The black frames the camel-and-cream column underneath without competing with it. Carry a structured dark-brown leather top-handle or shoulder bag. For the cold evening (about 4°C after 8pm), add an optional soft oatmeal or pale blush cashmere scarf. No leather skirt? Use a camel or cream wool midi skirt, or taupe wool straight trousers. This is the first tonal-camel day and the first collarless coat in a while, after this week's trench and jeans, cream shearling and ivory down.",
+    "jewelry": "Silver-led after yesterday's gold: small polished silver huggies or knot studs, and one long fine silver chain with a small drop pendant worn over the turtleneck, like the long chain Suzy wore. Add a steel watch and two or three thin stacked silver rings, then one thin gold ring to mix the metals, as Suzy did with her layered rings. Keep it light, because the long chain is the only necklace.",
+    "shoes": "Flat brown leather knee-high riding boots (flat or a low stacked heel under 2cm, not heels) in a warm cognac or chocolate brown that tones with the skirt, worn with thin nude or beige tights. The boots should meet or slip just under the skirt hem so no skin shows on a 4°C morning. It's dry all day, so smooth leather is fine. Prefer not to wear tall boots? Wear dark-brown suede penny loafers with sheer nude tights and an oatmeal ankle sock.",
+    "hair": "Long, glossy waves worn down with a soft centre part, like Suzy's. Let the hair fall in front of the shoulders over the camel turtleneck, and tuck one side behind your ear to show the silver huggie. A light smoothing cream or anti-static spray keeps the waves defined against the knit and the coat.",
+    "note": "This is a refined, quietly luxurious Tuesday outfit. A camel knit and a cream leather skirt are the same family of colour, so the outfit reads as one long, soft column, which flatters your 170cm frame, and the flared midi keeps it relaxed rather than tight. The black collarless coat adds the dark tailoring from your Pinterest board and keeps the beige from looking washed out. Silver jewellery and the long chain keep it modern. It's sunny but never above about 9.5°C, so keep the coat buttoned for the morning commute. Open it at lunch, and add the scarf after 6pm when it drops toward 4°C.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-01/suzy-1.jpg",
+        "caption": "Full-length shot of a camel fine turtleneck tucked into a cream-beige leather A-line midi skirt with brown knee-high boots and long loose waves, at the press conference for 'Seven O'Clock Breakfast Club for the Brokenhearted' (Lotte Cinema Konkuk Univ., Seoul, 30 Nov 2026, via Xportsnews). This is today's whole tonal outline. Choose flat riding boots in place of her Celine boots"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-01/suzy-2.jpg",
+        "caption": "Walking onto the stage at the same event: the leather midi swings out below the knee, and the long thin chain falls over the turtleneck (30 Nov 2026, OSEN via Chosun Ilbo). This shows how the skirt moves and where the long chain should sit"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-01/suzy-3.jpg",
+        "caption": "Close-up from the same press conference: the camel turtleneck with long sleeves over the hands, small earrings, thin stacked rings and glossy centre-parted waves (30 Nov 2026, via Dispatch). This is the hair, earring and stacked-ring reference. Today, swap her gold for silver"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-01/suzy-4.jpg",
+        "caption": "Mirror selfie in a black collarless bouclé Celine 'Maggie' coat, worn buttoned over a light top, with long waves down (fan outfit-info post on X 2031362300968579142, Mar 2026). This is the black round-neck coat that goes over today's camel-and-cream column"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "weekday": "Monday",
     "weather": {
