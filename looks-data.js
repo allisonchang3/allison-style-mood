@@ -1,5 +1,37 @@
 window.ALLISON_LOOKS = [
   {
+    "date": "2026-12-02",
+    "weekday": "Wednesday",
+    "weather": {
+      "summary": "Partly to mostly cloudy, dry and very still: a frosty start that warms up nicely by mid-afternoon, then stays mild-ish into the evening",
+      "temp": "About 2°C at 7–8am (feels like about −1°C), 3°C at 9am, 5°C at 10am, 8°C at noon, a peak of about 10°C from 2–4pm (feels like about 7°C), then 9°C at 6pm and about 8°C by 10pm (feels like about 6°C). The overnight low was about 1.5°C",
+      "rain": "0 mm of rain forecast all day, so no umbrella needed. The chance of a shower only creeps up to 15–34% late at night, after you're home. Wind is barely there (under about 5 km/h). Source: Open-Meteo forecast for Seoul"
+    },
+    "occasion": "Wednesday office / smart casual: a regular midweek workday at the office. It's polished enough for meetings and easy for coffee or dinner after work. Not a public holiday",
+    "clothes": "Soft grey and oatmeal under a long herringbone coat. This is Suzy's 'Master' premiere look from December 2016, adapted for the office. Wear a long-sleeve turtleneck rib-knit midi dress in oatmeal-grey (greige) or pale heather grey. It should skim the body without clinging and fall to mid-calf, with a soft high neck and sleeves long enough to push up a little at the wrist. For the frosty commute (feels like −1°C), the outer layer is a long, calf-length mid-grey herringbone wool coat with notched lapels, patch pockets and a relaxed, slightly dropped shoulder. Wear it buttoned in the morning and open from lunchtime, when it reaches about 10°C. Carry a small structured greige or stone leather top-handle bag on a shoulder strap, like Suzy's. Add an optional soft dusty-lavender cashmere scarf for the morning and evening. No knit dress? Wear an oatmeal fine turtleneck tucked into a grey rib-knit or wool midi skirt. This is the first knit dress since early November and the first herringbone coat on the site, after yesterday's camel, cream leather and black coat.",
+    "jewelry": "Gold-led after yesterday's silver: small polished gold hoops (or gold knot studs), and one fine gold chain with a small pendant worn over the turtleneck so it sits on the rib. Add a slim gold watch, a gold signet or band ring, and one thin silver ring to mix the metals. Warm gold looks especially good against grey and oatmeal, and keeping it small stops the look feeling formal.",
+    "shoes": "Flat taupe or mushroom suede ankle boots (a Chelsea or side-zip style, flat or a low heel under 2cm, not heels), so you get Suzy's taupe suede boot without her block heel. Wear them with thin taupe or grey tights, and let the dress hem fall over the top of the boot so no skin shows on a −1°C feels-like morning. It's dry all day, so suede is safe. Prefer not to wear boots? Wear black or dark-brown penny loafers with grey ribbed socks.",
+    "hair": "Soft half-up waves with a slight side part: twist the front sections back loosely and hold them with a small gold or tortoiseshell clip, and leave the rest of the waves long and loose over the coat. Pull out a few face-framing pieces, as Suzy wore hers, and tuck one side behind your ear to show the gold hoop. A little smoothing cream keeps the waves from going static against the wool.",
+    "note": "This is a quiet, cosy and very polished Wednesday outfit. A turtleneck knit dress is one easy piece, and the long herringbone coat over it makes a long, unbroken line that flatters your 170cm frame. The rib knit stays relaxed rather than tight. Grey, oatmeal and greige read soft and modern, and the herringbone adds texture without any print. Gold jewellery warms it up. The morning is the coldest part of the day, so keep the coat buttoned and the scarf on until about 10am. Open the coat after lunch, when it's around 10°C and calm, and add the scarf again for the evening at about 8°C.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-02/suzy-1.jpg",
+        "caption": "Full-length walking shot of a long mid-grey herringbone wool coat swinging open over a cream turtleneck rib-knit midi dress, with a small ivory bag, taupe suede ankle boots and long soft waves, at the VIP premiere of 'Master' (CGV Yeongdeungpo, Seoul, 19 Dec 2016, Star Daily News photo via X fan post 1454475265547984898). This is today's whole outline. Swap her block-heel boots for flat suede ones, and the cream dress for oatmeal-grey"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-02/suzy-2.jpg",
+        "caption": "Standing on the red carpet at the same premiere: the calf-length coat worn open, the turtleneck knit dress showing down the middle and a taupe top-handle bag on her shoulder (19 Dec 2016, Xportsnews). This shows the proportion: a long coat over a mid-calf knit dress, with nothing tight"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-02/suzy-3.jpg",
+        "caption": "Waist-up at the same event: the high rib turtleneck, the herringbone texture and notched lapels, a knit cuff showing at the wrist, a greige leather bag and loose waves with face-framing pieces (19 Dec 2016, Starnews via Nate News). This is the neckline, bag and hair reference. Add today's gold hoops and fine gold chain"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "weekday": "Tuesday",
     "weather": {
