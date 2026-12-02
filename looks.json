@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-03",
+    "weekday": "Thursday",
+    "weather": {
+      "summary": "Grey and wet in the morning: rain overnight, then light drizzle through the commute until about 11am. Dry from noon, then a clear, much colder evening",
+      "temp": "About 8.5°C at 7–9am (feels like about 7°C), dipping to about 7.5°C at 10–11am in the last of the rain (feels like about 5.5°C), a peak of about 10°C from 2–3pm (feels like about 7°C), then 7°C at 6pm (feels like about 4°C), 5.5°C at 8pm (feels like about 3°C) and about 3.5°C by 11pm (feels like about 1°C). Tonight's low is about 2.7°C",
+      "rain": "About 11.7 mm in total, mostly overnight (2–3 mm an hour around 2–3am). The commute has light rain of about 0.5 mm an hour from 6–9am, a slightly heavier burst of about 2 mm at 10am, and a last 0.3 mm at 11am. The rain chance falls from 78% at 8am to 22% at noon and 0% from 3pm. Bring a compact umbrella for the morning. Wind is light, peaking at about 11 km/h around 9am. Source: Open-Meteo forecast for Seoul"
+    },
+    "occasion": "Thursday office / smart casual: a regular workday at the office. It's neat enough for meetings and relaxed enough for coffee or an early dinner after work. Not a public holiday",
+    "clothes": "Navy, pale blue and ecru, a quietly preppy mix based on Suzy's navy-jacket-and-blue-shirt office look in 'Start-Up'. Start with a crisp pale sky-blue or dusty-blue cotton shirt. Under a navy fine merino crewneck, let only the collar and a sliver of cuff show. Tuck it softly into high-waisted ecru or cream wide-leg wool-blend trousers, ankle length, so the hems stay clear of wet pavement. For the drizzly morning (about 8°C, feels like 5–7°C), wear a navy double-breasted wool pea coat. It should be hip to upper-thigh length, with notched lapels, gently fitted through the body. Wear it buttoned until the rain stops around 11am, then open. Carry a structured tan or cognac leather shoulder bag on a long strap, like Suzy's, plus a compact navy umbrella. Add an ecru or oatmeal wool scarf for the evening, when it drops to about 4°C (feels like 1–3°C). Want to keep light trousers safe in the morning drizzle? Swap in dark-indigo straight jeans and keep everything else. This is the first pea coat and the first navy-blue-ecru story on the site, after yesterday's grey knit dress and Monday's camel and cream leather skirt. It's a trouser silhouette after two skirt and dress days.",
+    "jewelry": "Silver-led after yesterday's gold: small polished silver or white-gold hoops (or a silver knot stud) that show with hair tied back. Add one fine silver chain with a tiny pendant tucked just inside the open shirt collar, a steel bracelet watch, a thin silver bangle and one slim gold ring to mix the metals. Cool silver with navy and pale blue looks crisp and modern. Keep it small so the collar stays the focus.",
+    "shoes": "Clean white leather low-top sneakers with a slim sole and no big logos, worn with thin ecru or navy socks. Leather wipes clean after the morning drizzle, and white sneakers with navy and ecru read fresh rather than sporty. For a more formal day, wear black leather penny loafers with navy ribbed socks instead. Skip suede today because of the rain.",
+    "hair": "A low, loose ponytail at the nape with a soft side part, tied with a slim navy velvet or grosgrain ribbon. Pull out a few face-framing waves at the front, a softer version of Suzy's fringe in the 'Start-Up' stills. Tying it back keeps the waves from frizzing in the damp morning, and it keeps the shirt collar and silver hoops on show. A drop of anti-frizz cream on the lengths helps.",
+    "note": "This is a crisp, quietly preppy Thursday look in place of the usual camel or grey. The pale-blue collar peeking out from navy lights up the face, the way it does for Suzy, and ecru wide trousers keep it soft and modern rather than corporate. The hip-length double-breasted coat gives the look a defined waist, and the wide ankle-length trousers make a long, clean line on your 170cm frame. White leather sneakers keep it relaxed. The only tricky part is the morning drizzle, so keep the coat buttoned and the umbrella handy until about 11am. After that it's dry, about 10°C and calm, so open the coat. Wrap the scarf back on for the colder walk home after 6pm.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-03/suzy-1.jpg",
+        "caption": "Navy textured single-breasted jacket over a pale sky-blue shirt with the collar open, a tan leather shoulder-bag strap across the body, and long hair down, standing to ask a question at a start-up event (as Seo Dal-mi in tvN 'Start-Up', 2020, a.t.corner navy tweed jacket; tvN still via Marie Claire Korea, Nov 2020). The navy + pale blue + tan core of today's look. Swap her jacket for a navy pea coat over a navy crewneck"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-03/suzy-2.jpg",
+        "caption": "Close-up of the same 'Start-Up' look: the soft pale-blue shirt collar against navy, the tan leather strap and long, softly waved hair with face-framing pieces (tvN 'Start-Up' ep. 1, 2020, via Marie Claire Korea). The collar and colour reference. Let just this much blue show above the navy knit, and add today's small silver hoops"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-03/suzy-3.jpg",
+        "caption": "Navy double-breasted wool jacket over a navy high-neck knit, with ecru pinstriped wide trousers and hair pulled back loosely (Harper's Bazaar Korea May 2021 cover shoot with Dior, via Fashion Seoul). The navy-top, ecru-trouser proportion and the double-breasted line. Today's pea coat is the warmer, hip-length version of this"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "weekday": "Wednesday",
     "weather": {
