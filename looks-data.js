@@ -1,5 +1,42 @@
 window.ALLISON_LOOKS = [
   {
+    "date": "2026-12-04",
+    "weekday": "Friday",
+    "weather": {
+      "summary": "Clear, dry and calm all day: a freezing, bright start, a mild sunny afternoon, then a crisp, cold evening under clear skies. Sunrise 7:30am, sunset 5:13pm",
+      "temp": "About −0.2°C at 7am and 0°C at 8am (feels like about −3°C), about 3°C at 10am (feels like 1°C), 8°C at noon (feels like 5.5°C) and a peak of about 9.8°C at 2pm (feels like 7°C). It cools to about 7°C at 6pm (feels like 5°C), 5.5°C at 8pm (feels like 3.5°C) and about 5°C by 11pm. Today's low is about −0.3°C before dawn",
+      "rain": "No rain: 0 mm forecast and a 0% chance all day, so suede and light colours are safe. Wind is light, peaking at only about 9 km/h around 2pm. UV is low (max about 3). Source: Open-Meteo forecast for Seoul"
+    },
+    "occasion": "Friday office / smart casual flowing into an evening dinner or drinks: polished enough for the office and a nice restaurant, relaxed enough for a Friday. Not a public holiday",
+    "clothes": "Camel, chocolate brown and dark indigo, with a soft dusty-mauve accent. This is Suzy's camel wrap-coat airport look from December 2016, warmed up with Hyojin's chocolate-brown turtleneck from 'When the Stars Gossip'. Wear a fitted-but-not-tight chocolate-brown fine merino or cashmere turtleneck (long sleeves, thin enough to tuck), tucked into high-waisted dark-indigo straight-leg jeans, full length, with a slim dark-brown leather belt. On top, a long camel wool (or wool-cashmere) belted wrap coat that falls to mid-calf, with soft notched lapels and no buttons. Tie the belt softly at the waist rather than buckling it, the way Suzy does. Keep it tied for the freezing commute (about 0°C, feels like −3°C), wear it open with the belt hanging loose by the afternoon (8–10°C), then tie it again for the walk to dinner (about 5°C, feels like 3–4°C). Carry a small structured dusty-mauve, lilac-grey or soft blush top-handle bag with a long strap, like Suzy's quilted one. That is the only soft colour in the look. For the morning, add a soft oatmeal or camel cashmere scarf, worn under the coat collar and taken off at the office. This is the first belted wrap coat and the first camel-and-chocolate story on the site. After yesterday's navy pea coat with ecru trousers, Wednesday's grey herringbone coat over a knit dress and Monday's black coat with a leather skirt, it's a denim day for the first time this week.",
+    "jewelry": "Gold-led after yesterday's silver: small polished gold drop earrings or slim gold hoops that show when your hair is tucked behind one ear, like Suzy's. Add one fine gold chain with a tiny pendant worn over the turtleneck, a gold bracelet watch with a cream or champagne dial, and one or two thin stacked gold rings plus one slim silver ring to mix the metals. Warm gold looks rich against chocolate brown and camel. For dinner, you can swap in slightly longer gold drop earrings.",
+    "shoes": "Black smooth-leather flat ankle boots (a side-zip or Chelsea style with a flat or very low stacked sole under 2cm, slim and slightly pointed or almond toe), worn under the jeans hem with thin black socks. They echo Suzy's black ankle boots without the heel, keep your ankles warm for the −3°C feels-like morning and look sharp enough for dinner. Dark-brown leather penny loafers with chocolate or charcoal socks also work if you prefer a lighter shoe for the afternoon. The day is completely dry, so suede is fine too.",
+    "hair": "Long, glossy, loose waves worn down with a soft side part, with one side tucked behind the ear to show the gold earring, just like Suzy at the airport. Let a few face-framing pieces fall at the front, as in Hyojin's stills. A drop of shine serum or light hair oil on the ends keeps the waves smooth against the coat collar in the dry, cold air. For dinner, you can twist it into a loose low bun or leave it down.",
+    "note": "This is a warm, grown-up Friday look: a long camel wrap coat tied at the waist, a chocolate-brown turtleneck and dark straight jeans. The tied belt gives a defined waist and a long, clean line on your 170cm frame, and the calf-length coat keeps it polished enough for dinner even though it's denim. Chocolate under camel feels richer and more modern than another grey or cream knit, and the dusty-mauve bag adds one soft accent the way Suzy's lilac-grey bag does. It's a freezing but bright, dry and calm morning (about 0°C, feels like −3°C), so wear the scarf and keep the coat tied. By 2pm it's about 10°C and sunny, so you can open the coat. Tie it again for the walk to dinner after 6pm, when it's around 5–7°C. No umbrella needed today.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-04/suzy-1.jpg",
+        "caption": "Full-length shot of a long camel wool wrap coat with the belt tied softly at the waist, over a grey-taupe knit turtleneck, with a small lilac-grey quilted top-handle bag on a long strap, black ankle boots and long glossy waves, glancing back at Incheon Airport on the way to the 2016 MAMA in Hong Kong (2 Dec 2016, SPOTV News). The camel wrap coat, the tied waist and the dusty-mauve bag in today's look. Wear flat ankle boots instead of her heels, with dark jeans and a chocolate turtleneck underneath"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-04/suzy-2.jpg",
+        "caption": "Close-up from the same airport day: the soft camel wrap collar, the knotted belt, the ribbed turtleneck neckline and the knit cuff at her wrist, with small gold drop earrings, a thin ring and long waves tucked behind one ear (2 Dec 2016, via MK Sports). The collar line, the gold earrings and today's hair. Swap her grey knit for chocolate brown"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-04/hyojin-1.jpg",
+        "caption": "A chocolate-brown turtleneck under a light stone-coloured coat with the collar up, a cream bag strap across the body and long, soft brown waves with face-framing pieces, at night with snow falling (as Eve Kim in tvN 'When the Stars Gossip', 2025, still posted by Management SOOP on X, Feb 2025). The chocolate turtleneck under a light coat that's at the heart of today's look"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-04/hyojin-2.jpg",
+        "caption": "A cognac-brown suede jacket over a dark high-neck knit, with a small gold hoop and long waves falling over one shoulder, sitting at a bar in the evening (as Eve Kim in tvN 'When the Stars Gossip', 2025, still posted by Management SOOP on X, Feb 2025). Warm camel-brown over a dark turtleneck for after-work dinner, with small gold at the ear"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "weekday": "Thursday",
     "weather": {
