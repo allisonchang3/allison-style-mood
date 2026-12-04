@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-05",
+    "weekday": "Saturday",
+    "weather": {
+      "summary": "Grey and dry this morning, then a properly wet Saturday: rain starts around 11am, is heaviest from about 1pm to 5pm, and eases to light rain and drizzle through the evening. Sunrise 7:31am, sunset 5:13pm",
+      "temp": "About 3.3°C at 7am and 3.5°C at 8am (feels like about 1°C), 5°C at 11am (feels like 2.4°C), 6.7°C at 2pm (feels like 4°C), 8°C at 4pm (feels like 5.7°C), then a mild 8.5–8.8°C through the evening (feels like about 7°C). Today's range is about 3–9°C",
+      "rain": "Wet: about 51 mm in total. The rain chance jumps from 31% at 10am to 69% at 11am and 96–100% from noon to midnight. The heaviest bursts come around 2–4pm (7–8 mm an hour). Wind is light, peaking around 11 km/h. Take a full-size umbrella, wear waterproof boots and skip suede and pale hems. Source: Open-Meteo forecast for Seoul"
+    },
+    "occasion": "Saturday weekend casual: errands, a café or brunch, maybe a gallery, shop or dinner indoors while it pours. Relaxed, rain-proof and still put-together. Not a public holiday",
+    "clothes": "Black, charcoal and soft sage, made for rain. This takes Suzy's black leather jacket and black skirt from Celine's Cheongdam night, and Hyojin's long black leather coat over a green knit with glossy knee boots, then softens both for a calm weekend. Wear a fitted-but-not-tight pale sage fine merino mock-neck (a soft take on Hyojin's green) tucked into a charcoal wool-blend A-line skirt that ends just at or below the knee, with opaque charcoal tights. On top, a long black leather or coated faux-leather coat, below the knee, with a shirt collar and a self-tie belt. Leather sheds rain far better than wool, so you won't get a soggy coat by 3pm. Keep it buttoned and belted in the 1°C feels-like morning and open later when it's 8°C. If you'd rather wear denim, black straight jeans tucked into the boots work just as well. This is the site's first rain-proof leather-coat look, after this week's camel wrap coat, navy pea coat and grey herringbone coat.",
+    "jewelry": "Silver-led after yesterday's gold, like Suzy's stacked rings: small polished silver huggies or tiny silver hoops, two or three thin stacked silver or white-gold rings on one hand, plus one slim gold ring to mix the metals, and a steel watch. Add a fine silver chain with a small pendant worn over the mock-neck. Keep it to small, close pieces: nothing long that catches on the umbrella or the coat belt.",
+    "shoes": "Flat black glossy knee-high boots in rubber or patent leather, the rain-proof version of Hyojin's shiny knee boots. Choose a flat or lug sole under 2cm so they grip on wet pavements, and wear them over the charcoal tights so the skirt hem meets the boot. Flat black rubber Chelsea rain boots with grey socks are the easy backup. Leave suede and canvas sneakers at home today.",
+    "hair": "A low, loose ponytail with the waves left in the length, like Suzy at Celine: smooth the front back with a soft centre or side part, let one or two face-framing pieces fall, and tie it at the nape with a black elastic or a thin black velvet scrunchie. Rub a little anti-frizz cream or light oil through the lengths before you leave. Damp air makes curls puff up, and a tied-back shape keeps hair off the wet coat collar.",
+    "note": "This is a sleek, cosy rainy-Saturday look: a long black leather coat, a soft sage knit, a charcoal skirt and glossy flat knee boots, so nothing minds the rain. All the dark pieces keep it polished and quietly cool, and the sage knit keeps it soft. The long, belted coat and boots make a clean, tall line on your 170cm frame. Get out early if you can: it's dry until about 11am (3–5°C, feels like 1–2°C), then it pours from about 1pm to 5pm. Take a full-size umbrella and a zipped black leather crossbody or shoulder bag so your things stay dry. It's milder by evening at about 8–9°C, still drizzly.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-05/suzy-1.jpg",
+        "caption": "Black leather biker jacket over a black slim skirt, with a black structured bag, silver rings and long waves pulled into a low ponytail, glancing back at Celine's Cheongdam flagship year-end event (Dec 2025, Topstar News). The dark leather and dark skirt are today's base"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-05/suzy-2.jpg",
+        "caption": "Close-up at the same Celine event: the smooth low ponytail, sleek front with soft face-framing pieces, and the black leather collar (Dec 2025, Topstar News). This is today's rain-proof hair"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-05/hyojin-1.jpg",
+        "caption": "Long black leather coat over a green knit with glossy black knee boots, shoulder-length waves with a side part (fan post on X, 28 Nov 2026). Today's version swaps her green for soft sage and her boots for flat rubber ones"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-05/hyojin-2.jpg",
+        "caption": "The same day, seated: a black leather coat worn open over a green knit, with a layered silver chain necklace and soft waves (fan post on X, 28 Nov 2026). It shows how the leather coat reads open and relaxed once indoors"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "weekday": "Friday",
     "weather": {
