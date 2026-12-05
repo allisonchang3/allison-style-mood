@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-06",
+    "weekday": "Sunday",
+    "weather": {
+      "summary": "Grey, mild and mostly dry: overcast all day, with maybe a little drizzle around dawn and light rain only after about 1am tonight. Pavements may still be damp from yesterday's downpour. Sunrise about 7:33am, sunset about 5:14pm",
+      "temp": "About 9°C at 7–8am, 10–11°C by mid-morning, peaking around 13°C from 1pm to 3pm, then a mild 11–12°C through the evening. Today's range is about 8–13°C, unusually mild for December. A light-to-moderate breeze (about 13–19 km/h) makes it feel a couple of degrees cooler outside",
+      "rain": "Mostly dry. Any drizzle early on is tiny (under 0.5 mm), with about a 20–30% chance of a stray patch later. Light rain is due after about 1am Monday. Carry a compact umbrella just in case, and skip pale suede on the damp ground. Sources: MET Norway and wttr.in forecasts for Seoul (Open-Meteo hit its daily limit)"
+    },
+    "occasion": "Sunday weekend casual: a slow brunch or café, a walk, maybe a gallery or shop, and an early dinner. Relaxed but put-together. Not a public holiday",
+    "clothes": "Black, oatmeal and cognac, built around a dress. This takes Suzy's black gold-button shirt with its belted waist and brown bag (her 4 Dec Instagram story) and the belted shirt-dress shape of her airport trench dress, then makes it cosy for a mild, grey December Sunday. Wear a black shirt dress, midi or just below the knee, in fine wool, soft babycord or brushed cotton twill, with small gold or brass buttons and a self-tie or slim leather belt at the natural waist. It should be fitted through the shoulders and waist and fall easily below, never tight. Keep the collar open by one or two buttons. Add sheer black tights, 20–30 denier. Over it, wear a long oatmeal or cream chunky-knit cardigan coat, open or loosely belted. It's the soft-knit layer you love, and for 8–13°C with a breeze it's plenty, without another wool coat. Carry a cognac or tan leather shoulder bag or top-handle bag, like Suzy's brown bag. For a soft accent, add a thin dusty-blue or blush silk scarf knotted at the neck or tied to the bag handle. No dress? Wear a black gold-button shirt or cardigan tucked into a black or charcoal A-line midi skirt with the same belt",
+    "jewelry": "Gold-led after yesterday's silver, because the gold buttons call for it: small gold huggies or pearl-and-gold drops (Suzy wears small drops in the story), a fine gold chain with a tiny pendant in the open collar, a slim gold watch, and one thin silver ring to mix the metals. Two thin stacked rings on one hand echo her mirror selfie. Keep it quiet: no statement pieces with the buttons",
+    "shoes": "Dark-brown or cognac leather penny loafers over the sheer black tights. Pick a flat or low lug sole, which grips if the pavement is still damp. Alternatives: black leather ballet flats or Mary Jane flats for brunch, or flat dark-brown ankle boots if you'll walk a lot. Skip pale suede today",
+    "hair": "Waves pulled into a soft, low twisted bun or low knot at the nape, with a deep side part and a few face-framing pieces left out, close to Suzy's tucked-back hair in the story. Use a little anti-frizz cream on the lengths for the damp air. If you'd rather wear it down, try loose waves tucked behind one ear on the side-part side, so the collar and earrings still show",
+    "note": "This is a mild, grey-Sunday look: a belted black shirt dress with gold buttons, a long oatmeal knit cardigan coat and cognac loafers and bag. It's dressier than jeans but still easy for brunch and a walk. Black with gold buttons and brown leather feels classic and quietly preppy, and the chunky oatmeal knit makes it soft and modern rather than formal. The belted waist and long open knit give you long, clean lines on your 170cm frame. It changes up the week too: it's the first black dress since 11-27, and the first time in a while that a knit coat takes the place of a wool coat.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-06/suzy-1.jpg",
+        "caption": "Mirror selfie in a black textured shirt with small gold buttons and a belted waist, a brown leather bag at her side, small drop earrings, stacked rings and hair tucked back, promoting 'Seven O'Clock Breakfast Club for the Brokenhearted' (Instagram story @skuukzky, 4 Dec 2026, via X fan repost 2128813198593937441). The black + gold buttons + brown bag palette for today"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-06/suzy-2.jpg",
+        "caption": "A belted taupe trench-style shirt dress tied softly at the waist, knee length, with black ankle boots and a short tucked bob, at Incheon Airport (News1 photo, via X fan post 2080883715044147214). The belted shirt-dress shape and waist placement for today, in black instead of taupe"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "weekday": "Saturday",
     "weather": {
