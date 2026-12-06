@@ -1,5 +1,42 @@
 window.ALLISON_LOOKS = [
   {
+    "date": "2026-12-07",
+    "weekday": "Monday",
+    "weather": {
+      "summary": "Grey and mild, turning wet: cloudy and dry through the morning commute, then light-to-moderate rain from about noon until roughly 8–9pm, easing to the odd shower late tonight. Sunrise about 7:33am, sunset about 5:14pm",
+      "temp": "About 9°C at 7–8am, 10–11°C by mid-morning, peaking around 11–11.5°C at midday, then 10°C through the afternoon and 9°C by 9pm. Today's range is about 8–11.5°C. A light breeze (about 10–19 km/h, gustier in the morning) makes it feel a degree or two cooler, and the damp makes it feel chillier than the number",
+      "rain": "Rain is likely from about noon to 8pm (70–75% chance), adding up to roughly 5–9 mm, with the heaviest spells around 12–2pm and 5pm. Bring a full-size or sturdy compact umbrella, wear shoes with a grippy sole, and skip suede and pale fabrics at the hem. Sources: MET Norway and wttr.in forecasts for Seoul (Open-Meteo hit its daily limit)"
+    },
+    "occasion": "Monday office / smart casual: a regular work day, with a dry commute in and a wet one home. Polished but practical. Not a public holiday",
+    "clothes": "Navy, black and crisp white, with one soft blush accent. Today borrows Suzy's long H-line navy coat with black tights and a blush top-handle bag (her February 2019 Paris airport look), plus Hyojin's black pinafore over a crisp white shirt (her 'The People Upstairs' press event). Wear a charcoal or black wool pinafore dress or sleeveless knit dress at knee or just-below-knee length, fitted at the shoulders and falling into soft pleats or an easy A-line, never tight. Wear a crisp white cotton poplin shirt under it with the collar out and the cuffs showing. Add black opaque tights, 60–80 denier, which suit the damp chill. Over it all, wear a long navy wool coat, straight and relaxed with a shawl or notched collar, worn open on the dry walk in and closed in the afternoon rain. Carry a small structured blush-pink or dusty-rose top-handle bag in smooth or coated leather, which shrugs off drizzle, like Suzy's pale pink Lady Dior. If you'd rather not wear a dress, tuck the white shirt into a charcoal pleated midi skirt and add a black fine-knit V-neck vest over it",
+    "jewelry": "Silver-led after yesterday's gold. It looks crisp against white and navy: small silver or white-gold huggies or pearl studs, a short fine silver chain sitting just inside the shirt collar, a steel bracelet watch (Suzy wears a silver watch in the photos), and one thin gold ring to mix the metals. Keep it minimal, since the white collar is already the focal point",
+    "shoes": "Flat black leather Chelsea or lace-up ankle boots with a low lug sole. They're waterproof enough for the afternoon rain, and they look neat with opaque tights. Polished black leather Mary Jane flats like Suzy's work for the dry morning, but they're risky on wet pavement after noon, so pack them for the desk if you love them. No suede today",
+    "hair": "Waves gathered into a soft, loose low braid down the back, a little undone, with a side part and a few face-framing pieces left out, close to Hyojin's pulled-back hair with soft strands at the face. It keeps the shirt collar clean and survives humidity better than waves worn down. Smooth a little anti-frizz cream through the lengths. Finish with a thin black velvet ribbon or a small silver clip at the end",
+    "note": "This is a rainy-Monday office look: a long navy coat over a charcoal pinafore and crisp white shirt, with black tights, flat black boots and a small blush bag. It's quietly preppy and very polished, but practical for an afternoon of rain. The long straight coat and knee-length dress give you a long, clean line on your 170cm frame, and the white collar and blush bag stop the dark colours from feeling heavy. It changes up the week too. After yesterday's black shirt dress and cognac, this swaps in navy, a pinafore-and-shirt layer and blush, and it's the first flat boot since Saturday's rain boots.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-07/suzy-1.jpg",
+        "caption": "Full-length shot of a long, straight navy wool coat worn open over a black embroidered dress, with black opaque tights, black velvet Mary Jane flats, a pale metallic-pink Lady Dior top-handle bag and a silver watch, with long soft waves, leaving Incheon Airport for Dior's Paris show (Xportsnews, 24 Feb 2019). The coat line, black tights and blush bag for today"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-07/suzy-2.jpg",
+        "caption": "Two closer angles from the same airport day: the relaxed shawl collar and patch pockets of the navy coat, the pink top-handle bag carried in the crook of the arm and waves pushed back from the face (Fashionn, 24 Feb 2019). Shows how the blush bag lifts all the dark navy"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-07/hyojin-1.jpg",
+        "caption": "Full-length shot of a black pleated pinafore dress over a crisp white shirt with a pointed collar and full sleeves, hair pulled back, at the press conference for 'The People Upstairs' (Xportsnews, 25 Nov 2025). The pinafore-over-shirt layering for today. Wear yours to the knee with opaque tights and flat boots instead of a mini with pumps"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-07/hyojin-2.jpg",
+        "caption": "Close-up from the same press conference: the crisp white collar laid over the black bodice, sparkling drop earrings and hair loosely pulled back with soft face-framing strands (Xportsnews, 25 Nov 2025). The collar detail and the soft pulled-back hair for today"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "weekday": "Sunday",
     "weather": {
