@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-08",
+    "weekday": "Tuesday",
+    "weather": {
+      "summary": "Grey, mild and wet for most of the day: drizzle from before dawn turns into steady light rain for the morning commute, lasting until about 1–2pm, then patchy drizzle through the afternoon and mostly dry by about 7pm. Sunrise about 7:33am, sunset about 5:13pm",
+      "temp": "A narrow, damp range: about 7°C at 7–8am, 6.5–7°C through the morning, peaking near 8°C around 1pm, then easing back to 6.5°C by evening. Today's range is about 6.5–8°C. The wind is light (about 6–11 km/h), but the damp makes it feel more like 4–6°C",
+      "rain": "Rain is very likely from about 6am to 2pm (90–100% chance), heaviest around 7–9am and again near noon, adding up to roughly 8–11 mm, then only light drizzle (about 0.2 mm an hour) until about 6pm. Take a full-size umbrella for the morning, and wear rubber-soled leather shoes rather than suede. Sources: Open-Meteo and wttr.in forecasts for Seoul"
+    },
+    "occasion": "Tuesday office / smart casual: a regular work day with a wet commute in and a mostly dry one home. Polished but practical. Not a public holiday",
+    "clothes": "Soft dusty blue, brown houndstooth and charcoal, with cream underneath. Today borrows Suzy's soft blue cardigan with a brown houndstooth skirt and her houndstooth jacket with a black top-handle bag (both from her Harper's Bazaar x Celine shoot), plus Hyojin's short collarless wool jacket over a knit (depound). Wear a soft dusty-blue mohair or brushed-wool crewneck cardigan, buttoned all the way up as a top, fitted but not tight, over a thin cream fine-rib high-neck top so a little cream shows at the neck. Wear a brown-and-cream houndstooth wool A-line midi skirt with a neat waistband, falling just below the knee. Add chocolate-brown opaque tights, 60–80 denier. Over it, wear a short, boxy, collarless charcoal wool jacket, hip length with patch pockets and dark buttons (a short car-coat shape, new this week). Carry a full-size umbrella, since a short wool jacket handles light rain but not a soaking. Add a cream or camel wool scarf for the damp morning. Carry a small structured black top-handle bag in croc-embossed or smooth coated leather that wipes dry. If you'd rather wear trousers, swap the skirt for straight charcoal wool trousers and keep the blue cardigan and houndstooth for the jacket or scarf",
+    "jewelry": "Gold-led after yesterday's silver. Warm gold suits the brown houndstooth and makes the dusty blue glow: small gold knot or dome studs, a thin gold chain with a tiny pendant sitting on the buttoned cardigan, a gold bracelet watch, and one thin silver ring to mix the metals. Keep it small, since the houndstooth is already the pattern",
+    "shoes": "Dark-brown polished leather penny loafers with a low lug or rubber sole. They grip wet pavement, they look smart with chocolate tights, and a quick wipe dries them. Polished black leather Mary Jane flats like Suzy's work if you'd rather wear black with the bag, but pick a rubber sole. No suede, no heels",
+    "hair": "Waves twisted half up and held with a tortoiseshell claw clip at the back, with the lengths left down and soft face-framing pieces at the front, close to Hyojin's soft half-tied hair. It keeps hair off the scarf and cardigan collar and copes with the humidity better than all-down waves. Work a little anti-frizz cream or light oil through the ends before you leave",
+    "note": "This is a rainy-Tuesday office look: a dusty-blue buttoned cardigan, a brown houndstooth midi skirt and chocolate tights under a short charcoal wool jacket, with brown lug loafers and a small black top-handle bag. It's quietly preppy with a little Parisian polish, and the short jacket over a below-the-knee skirt keeps your 170cm proportions long. Soft blue against brown is gentle, and the gold jewellery warms it up. It also changes up the week. After yesterday's long navy coat, charcoal pinafore and black boots, this is the first short jacket, the first houndstooth and the first dusty-blue knit of the week, and it swaps boots for loafers.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-08/suzy-1.jpg",
+        "caption": "A soft, fuzzy blue cardigan with a cream patterned yoke and a lace collar, over a brown houndstooth skirt with white socks and glossy black Mary Janes, long hair down (Harper's Bazaar Korea Dec 2024 Celine ambassador shoot, posted 27 Nov 2024). The blue knit and brown houndstooth pairing for today. Choose a softer dusty blue, and wear your skirt to midi length with flat loafers instead of her chunky heeled Mary Janes"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-08/suzy-2.jpg",
+        "caption": "A black-and-cream houndstooth jacket over a cream high-neck top, with a small structured black croc top-handle bag (Celine 16) and long waves with bangs (same Harper's Bazaar Korea Celine shoot, Nov 2024). This shows how houndstooth looks with a cream neckline and a neat black top-handle bag, which is today's bag"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-08/hyojin-1.jpg",
+        "caption": "A short, boxy, collarless dark wool jacket with patch pockets and metal buttons, worn over a grey knit and a blue check shirt with a matching short skirt, and long soft waves (depound Winter 2024 campaign, via Fashion Seoul, 21 Oct 2024). The hip-length jacket shape for today. Choose yours in charcoal and wear it over the cardigan and midi skirt"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-08/hyojin-2.jpg",
+        "caption": "A soft, fuzzy pointelle cardigan buttoned up as a top, with dark straight jeans, velvet Mary Jane flats and hair loosely half-tied with face-framing pieces (depound FW 2025 campaign, via Fashion Seoul, 20 Aug 2025). This shows how a fluffy cardigan buttoned as a top looks polished, not sloppy. Hers is blush. Today's is dusty blue, but a blush one works too. It's also the soft half-up hair"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "weekday": "Monday",
     "weather": {
