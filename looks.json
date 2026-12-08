@@ -1,5 +1,32 @@
 [
   {
+    "date": "2026-12-09",
+    "weekday": "Wednesday",
+    "weather": {
+      "summary": "Grey, damp and chilly all day: light rain and drizzle come and go from dawn, heaviest around late morning to noon, with a short drier spell in the early afternoon before patchy drizzle returns from about 4pm into the evening. Sunrise about 7:35am, sunset about 5:14pm",
+      "temp": "Flat and cold: about 5°C at 8am, 5–6°C through the day and about 4–5°C by evening. A steady breeze of about 12–14 km/h and the damp make it feel like 2–4°C",
+      "rain": "Light rain on and off (about 25–45% chance in any hour), mostly 0.1–0.5 mm an hour and only about 2–3 mm in total, peaking around 11am–1pm. A compact umbrella is enough. Choose rubber soles and a coat that sheds drizzle. Sources: met.no and wttr.in forecasts for Seoul (Open-Meteo was unavailable this morning)"
+    },
+    "occasion": "Wednesday office / smart casual: a regular mid-week work day with a drizzly commute both ways. Not a public holiday",
+    "clothes": "Heather grey, dark olive and chocolate brown, wrapped in taupe and soft check. Today takes Suzy's two-scarf trick (a solid taupe wool scarf knotted with a thinner cream-and-red check one) and her dark coat with a taupe check scarf from the same winter trip. Wear a soft heather-grey crewneck in lambswool or merino, fitted but not tight, over a thin cream long-sleeve tee so a sliver of cream shows at the hem and cuffs. Wear high-waisted dark chocolate-brown fine-wale corduroy straight trousers, full length and grazing the ankle boot, with a slim black leather belt. On top, wear a dark-olive diamond-quilted jacket or car coat, mid-thigh length, with a brown corduroy collar and snap front. It's light, warm, and sheds today's drizzle better than wool. Wrap a large taupe or mushroom wool scarf twice around and loosely knot it, then add a thinner check scarf in cream, taupe and a little wine red, tucked in the way Suzy wears hers. One scarf is fine if you only have one, so pick the check. Carry a structured black leather shoulder bag in smooth or pebbled leather that wipes dry, plus a compact umbrella. If you'd rather wear denim, swap the cords for dark-indigo straight jeans and keep everything else. If you don't have a quilted jacket, wear a dark wool coat with the same scarves",
+    "jewelry": "Silver-led after yesterday's gold. Small polished silver hoops that peek out above the scarf, a thin silver chain on the grey knit (it shows indoors once the scarf comes off), a slim silver bracelet watch, and one thin gold ring to mix the metals. Keep it quiet, since the scarves frame your face",
+    "shoes": "Flat black leather Chelsea boots with a rubber sole and a low heel under 2cm. They keep feet warm and dry on wet pavement and sit neatly under the straight cords. Or wear black penny loafers with a rubber sole and grey ribbed wool socks for a more preppy look. No suede, no heels",
+    "hair": "Long, loose waves with a centre part and soft face-framing pieces, left down and lightly tucked into the scarf like Suzy's 'muffler hair'. Tucking keeps the lengths out of the drizzle and the wind, and the scarf hides any frizz at the ends. Scrunch a little curl cream through the lengths before you leave, and pull a few front pieces out over the scarf once you're indoors",
+    "note": "This is a drizzly-Wednesday office look: a heather-grey crewneck and chocolate corduroy trousers under a dark-olive quilted jacket, with Suzy's layered taupe and check scarves, flat black Chelsea boots and a black shoulder bag. It's quietly preppy in a countryside way but still polished for work. The quilting deals with light rain, and the scarves keep the 2–4°C feels-like temperature off your neck. It also changes up the week. After camel, black leather, black-and-oatmeal, navy and yesterday's dusty-blue houndstooth, this is the first quilted jacket, the first corduroy and the first olive-and-grey palette, and it's the first silver-led day since Monday. The short jacket over full-length trousers keeps your 170cm lines long and clean.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-09/suzy-1.jpg",
+        "caption": "A close-up selfie in a car on a snowy day: a big taupe wool scarf knotted high, with a thinner cream, green and red check scarf layered over it, and long loose waves tucked in at the neck (her Instagram @skuukzky, via Cosmopolitan Korea, Oct 2025). This is today's two-scarf idea. Choose a check with more taupe and cream and less colour to keep it quiet"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-09/suzy-2.jpg",
+        "caption": "Browsing a Prague souvenir shop in a dark coat with a taupe check fringed scarf wrapped high, hair long and loose over it (her Instagram @skuukzky, via Cosmopolitan Korea, Oct 2025). It shows how a dark outer layer and a taupe scarf frame the face. Today you swap the coat for a dark-olive quilted jacket"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "weekday": "Tuesday",
     "weather": {
