@@ -1,5 +1,37 @@
 window.ALLISON_LOOKS = [
   {
+    "date": "2026-12-10",
+    "weekday": "Thursday",
+    "weather": {
+      "summary": "Wet, grey morning, then drying out. Steady light rain from before dawn through the commute, heaviest around 6–10am, easing to drizzle by midday, and mostly dry from about 3pm into the evening. Sunrise about 7:36am, sunset about 5:14pm",
+      "temp": "Cold and flat: about 3°C at 8am, rising only to about 5°C by mid-afternoon and staying around 5°C into the evening. The wind is light (about 4–8 km/h), but the damp makes it feel like 0–3°C",
+      "rain": "About 9 mm in total, mostly 1–1.5 mm an hour between 5 and 10am, then 0.1–0.8 mm an hour until about 2pm. Take a full-size umbrella for the morning, and wear water-resistant outerwear and rubber-soled shoes. Source: Open-Meteo hourly forecast for Seoul"
+    },
+    "occasion": "Thursday office / smart casual: a regular work day with a rainy morning commute and a dry walk home. Not a public holiday",
+    "clothes": "A quietly preppy, slightly geek-chic office look in navy, white and light denim, from Suzy's shirt, knit and silk-scarf selfie, with her long collarless coat for the commute. Wear a crisp white collared shirt (or a soft ivory blouse) under a fitted navy fine crewneck or a buttoned navy cardigan. Let the shirt cuffs show a little at the wrists and the collar sit just above the neckline. Tie a small silk scarf in brown, cream and navy in a low knot at the collar, the way she does. For the bottom half, wear light-to-mid-wash high-waisted straight jeans at full length so they skim the boot. On top, wear a long navy or black collarless wool coat, below the knee, buttoned for the rain (a water-repellent wool blend is ideal). Carry a structured black leather top-handle bag that wipes dry, plus a full-size umbrella for the morning. If you'd rather not wear jeans in the rain, swap them for charcoal wool straight trousers. If you don't have a silk scarf, a thin cream wool scarf works",
+    "jewelry": "Gold-led after yesterday's silver. Small gold huggies, a slim gold watch on a black leather strap, and one thin silver ring to mix the metals. Skip the necklace, because the silk scarf sits at the collar. If you wear glasses, clear or light-tortoise round frames finish Suzy's look",
+    "shoes": "Flat black leather knee boots with a rubber sole and a block heel under 2cm, worn under or over the straight jeans. They keep you warm and dry through the wet morning. Pack (or keep at your desk) black round-toe ballet flats with thin black socks for the office and the dry evening, like Suzy's flats in the selfie. No suede today, and no heels",
+    "hair": "A low, loose ponytail at the nape with a centre part and soft face-framing strands, tied with a thin black velvet ribbon or elastic. It holds up in the damp and sits neatly above the coat collar. Once the rain stops, take it down into long loose waves with root volume, like Suzy's selfie",
+    "note": "The key is the small details that make it preppy: the shirt collar and cuffs showing, a silk scarf knotted at the neck, and light denim to keep it young. Then the long, clean collarless coat makes it polished for the office. It's navy-and-white like last week's pea-coat day, but the silk scarf, light jeans and long coat give it a different feel. The weather turns dry around 3pm, so you can wear the flats for the walk home",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-10/suzy-1.jpg",
+        "caption": "Selfie in a navy knit over a white collared shirt, with a small brown patterned silk scarf at the collar, clear round glasses, light-wash straight jeans, black ballet flats and long loose waves (her Instagram @skuukzky, via bnt news, 2 Dec 2026). This is today's main formula: shirt plus knit plus silk scarf, with light denim"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-10/suzy-2.jpg",
+        "caption": "A long, dark collarless wool coat over a white tie-neck blouse, with flat black knee boots and a low ponytail, in front of a wine cellar (her Instagram @skuukzky, via bnt news, 2 Dec 2026). It shows the long, clean coat line and knee boots for today's wet commute, with the hair tied low"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-10/suzy-3.jpg",
+        "caption": "Mirror selfie from the same trip: the long collarless coat buttoned, a structured black top-handle bag, black knee boots and the white blouse collar showing at the neck (her Instagram @skuukzky, via bnt news, 2 Dec 2026). It shows the bag and boots with the coat closed against the rain"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "weekday": "Wednesday",
     "weather": {
