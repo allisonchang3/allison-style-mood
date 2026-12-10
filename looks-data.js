@@ -1,5 +1,37 @@
 window.ALLISON_LOOKS = [
   {
+    "date": "2026-12-11",
+    "weekday": "Friday",
+    "weather": {
+      "summary": "Dry and grey. Foggy at first light, a little hazy sun through the morning, then cloudy from late morning into the evening. No rain expected",
+      "temp": "Cold but steady: about 3°C at 8am, peaking around 6°C mid-afternoon, about 5°C at 6pm and 4°C by 9pm. Light wind (about 5–8 km/h), so it feels close to the real temperature, 1–5°C",
+      "rain": "None forecast all day (0 mm). No umbrella needed. Source: met.no hourly forecast for Seoul (Open-Meteo hit its daily limit)"
+    },
+    "occasion": "Friday office / smart casual, with room for an easy end-of-week dinner. Not a public holiday",
+    "clothes": "Soft tonal blush, softened with cream and a touch of burgundy, from Suzy's matching knit cardigan and skirt on 'You Quiz on the Block' (aired 10 Dec). Wear a fitted blush-pink fine-knit crewneck cardigan, buttoned all the way up as a top and cropped right at the waist. Pair it with a matching or near-matching blush knit midi skirt, high-waisted and straight, falling to mid-calf (a soft A-line works too). Hers has a few burgundy flower appliqués; a plain set is just as good, and one small burgundy detail keeps it from feeling too sweet. Over it, wear a long cream or ivory wool coat, single-breasted and below the knee, buttoned for the cold commute and open indoors. Add a soft oatmeal or burgundy wool scarf for the morning. Carry a structured burgundy or dark-brown leather shoulder bag. If you don't have a knit skirt, wear the blush cardigan with a cream or dove-grey wool midi skirt or cream straight trousers",
+    "jewelry": "Warm gold with a rose-gold tone, like Suzy's: small gold chain-link drop earrings, two or three thin stacked gold/rose-gold rings, and one thin silver ring to mix the metals. Wear a slim silver-tone watch. Skip the necklace so the clean crewneck and buttons stand out",
+    "shoes": "Black or dark-burgundy leather ballet flats or Mary Janes with opaque taupe or nude-blush tights (it's a dry day, so smooth leather is fine). For more warmth on the walk, swap in flat dark-brown leather ankle boots",
+    "hair": "Suzy's sleek low bun: centre part, hair smoothed back and twisted into a soft, low bun at the nape, with one or two face-framing strands left loose at the front. For dinner, let it down into soft waves",
+    "note": "This week has been navy, olive and grey, so Friday is softer. One blush colour from top to skirt reads polished, not sweet, when the coat is a clean cream and the accents stay dark (burgundy bag, black flats). Fit matters: the cardigan should be fitted but not tight, and the skirt should skim the hips, not cling. No Hyojin Kong match today. Her recent photos are travel stories, and her closest blush look was already used on 13 Nov, so all three refs are Suzy",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-11/suzy-1.jpg",
+        "caption": "Close-up of a fitted blush-pink crewneck knit cardigan buttoned up as a top, with burgundy flower appliqués, small gold chain-link drop earrings (FRED Force 10) and a sleek low bun with a centre part and face-framing strands ('You Quiz on the Block', tvN, aired 10 Dec 2026, via X fan post). The colour, the neckline and today's hair"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-11/suzy-2.jpg",
+        "caption": "Seated in the same matching blush knit set: the cropped buttoned cardigan over the high-waisted knit midi skirt, with thin stacked gold rings ('You Quiz on the Block' still, Dec 2026, via X fan post). Shows the tonal top-and-skirt proportion"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-11/suzy-3.jpg",
+        "caption": "Same episode, seated beside the host: the full blush cardigan and skirt set, with the knit skirt reaching the calf ('You Quiz on the Block' still, Dec 2026, via X fan post). Add today's cream coat and dark flats for the office"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "weekday": "Thursday",
     "weather": {
