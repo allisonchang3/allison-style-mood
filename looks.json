@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-12",
+    "weekday": "Saturday",
+    "weather": {
+      "summary": "Clear, sunny and dry all morning, with high clouds drifting in after about 3pm and a grey, dry evening. No rain or snow",
+      "temp": "Cold start: about −2°C at 8am, 0°C by 10am, peaking around 4–5°C at 2–3pm, then about 2.5°C at 6pm and 1–2°C late evening. Very light wind (about 5–7 km/h), so it feels close to the real temperature",
+      "rain": "None forecast all day (0 mm). No umbrella needed. Source: met.no hourly forecast for Seoul (Open-Meteo hit its daily limit)"
+    },
+    "occasion": "Saturday weekend casual: brunch, a walk or errands around town. Not a public holiday",
+    "clothes": "A cosy, quiet puffer day after a week of wool coats and skirts. Wear a mid-length matte greige/taupe down puffer with a soft hood and a self-tie waist belt, cinched so it keeps your shape (like Suzy's K2 look), zipped up for the sub-zero morning. Underneath, a fitted cream ribbed turtleneck knit. If you want a soft accent, add a dusty-lavender or blush fine-knit hoodie over the turtleneck so the hood sits at the collar of the puffer (Suzy's pink-hoodie idea). For the bottom, high-waisted ecru or ivory wide-leg jeans (cream wide wool trousers also work), full length to the ankle. Carry a soft dark-brown leather shoulder bag to ground all the light tones. Optional: a soft oatmeal or lavender cashmere scarf for the cold morning walk",
+    "jewelry": "Silver-led after yesterday's rose gold: small polished silver hoops, a steel watch worn over the knit cuff, and one thin gold ring to mix the metals. Skip the necklace, since the turtleneck and hood fill the neckline",
+    "shoes": "Clean cream or white low-profile leather sneakers with cream ribbed socks (dry sunny day, so light shoes are safe). For extra warmth on a long walk, swap in flat taupe suede ankle boots",
+    "hair": "Long soft waves down with a centre part, pulled forward over your shoulders, under a soft oatmeal or cream knit bucket hat or beanie, like Hyojin's dog-walk look. Keep a few face-framing strands loose. Take the hat off indoors and shake the waves out with your fingers",
+    "note": "Proportions are what keep a puffer looking chic, not sporty: belt it at the waist, keep it mid-length, and let the full-length wide jeans balance the volume on top. A tonal greige-cream-ivory palette with one dark accent (the brown bag) reads polished, and the lavender or blush hoodie adds a soft touch. Suzy refs show the belted puffer + white wide pants + sneakers formula and a long padded coat with a pink hood layer; Hyojin's shows the dark puffer + beige trousers + knit bucket hat weekend version",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-12/suzy-1.jpg",
+        "caption": "Belted greige down puffer with a hood over white wide-leg pants and white sneakers, long waves down (K2 photo event, Seongsu, Oct 2024, via Star Today/MK). The belted-puffer + light wide pants + sneakers formula for today"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-12/suzy-2.jpg",
+        "caption": "Long white padded coat open over a soft pink hoodie and a dark skirt with boots, long straight hair down (film stage greeting, Dec 2018, via Ilgan Sports). The soft pink/blush hood layered under a padded coat"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-12/hyojin-1.jpg",
+        "caption": "Dark puffer with beige straight trousers, sneakers and a knit bucket hat on a winter dog walk (Instagram, Nov 2024, via MK). The puffer + beige trousers + knit hat weekend look"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "weekday": "Friday",
     "weather": {
