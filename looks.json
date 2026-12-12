@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-13",
+    "weekday": "Sunday",
+    "weather": {
+      "summary": "Grey and overcast all day, but dry. Calm, with only a light breeze",
+      "temp": "About 2°C at 8am, 4°C by 11am, peaking around 6–7°C at 2–4pm, then about 5°C in the evening. Light wind (about 1–3 m/s), so it feels close to the real temperature. Milder than yesterday's sub-zero start",
+      "rain": "None forecast (0 mm). No umbrella needed. Source: met.no hourly forecast for Seoul (Open-Meteo hit its daily limit)"
+    },
+    "occasion": "Sunday weekend casual going-out: brunch, a gallery or a film, a walk around town. Not a public holiday",
+    "clothes": "Glen check, oatmeal and dark denim: a quietly preppy weekend look built from Suzy's grey glen-check blazer over dark wide jeans and Hyojin's soft oatmeal knit with dark jeans. Start with a fitted (not tight) oatmeal or soft camel fuzzy rib crewneck knit, with a thin white tee underneath so a clean white line peeks at the neck and hem, the way Hyojin wears it. Add dark-indigo high-waisted straight or slightly wide jeans, full length. Over the top, a relaxed grey glen-check wool blazer worn open (a relaxed black wool blazer works too, like Hyojin's). For outside, add a long charcoal or black wool coat over the blazer, plus a soft brown-and-cream check wool scarf looped once. For a soft accent, swap the oatmeal knit for a dusty-lavender one. Bag: a structured black leather shoulder bag, or a small ivory leather backpack for a lighter, Suzy-style weekend touch",
+    "jewelry": "Gold-led after yesterday's silver: small gold hoops, a long thin gold chain with a small pendant over the knit, a slim gold watch on a black or brown strap, and one thin silver ring to mix the metals. Optional: thin tortoiseshell oval glasses for a geek-chic touch",
+    "shoes": "Black leather penny loafers with white or cream ribbed socks, like Hyojin's. Black ballet flats with dark socks also work for a dressier brunch",
+    "hair": "Long soft waves down with a centre part. Tuck the back under the scarf outdoors and leave a few face-framing strands loose. For a slower, errand-style day, add a brown corduroy cap like Suzy's",
+    "note": "The blazer is what keeps jeans and a fuzzy knit looking polished rather than sloppy. The coat goes on top only for the walk, so take it off indoors and the blazer look still works. Keep to three colours (grey check, oatmeal and dark indigo) plus black accessories so it stays calm and classic.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-13/suzy-1.jpg",
+        "caption": "Relaxed grey glen-check blazer over dark-indigo wide jeans, with a white leather backpack and a brown cap in hand, long waves down, on a winter evening walk (Instagram @skuukzky, 15 Jan 2025, via Fashion Seoul). The check blazer + dark denim base for today"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-13/suzy-2.jpg",
+        "caption": "The same glen-check blazer and dark jeans seated in a café with a brown corduroy cap and a slim watch (same Instagram set, Jan 2025, via Fashion Seoul). Shows the blazer up close and the relaxed weekend mood"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-13/hyojin-1.jpg",
+        "caption": "Fitted oatmeal fuzzy rib knit with a white tee peeking at the neck and hem, over dark-indigo wide jeans, mid-length hair down, at a film audience talk for 'The People Upstairs' (Instagram, Dec 2025, via W Korea). The soft knit + dark denim core"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-13/hyojin-2.jpg",
+        "caption": "Hyojin (left) in a black jacket over a white top, a brown-and-cream check scarf, mid-wash straight jeans and black loafers, with castmates by the film poster (Instagram, Dec 2025, via W Korea). The dark jacket, check scarf and loafers finish"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "weekday": "Saturday",
     "weather": {
