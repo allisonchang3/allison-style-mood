@@ -1,5 +1,37 @@
 window.ALLISON_LOOKS = [
   {
+    "date": "2026-12-14",
+    "weekday": "Monday",
+    "weather": {
+      "summary": "Grey and cloudy all day but dry, with a steady breeze (about 3.5–4 m/s), so it feels 2–3°C colder than the reading",
+      "temp": "About 5°C at 8am, peaking around 7°C at 1–3pm, then down to about 4°C by 8pm. Feels like roughly 3°C on the commute",
+      "rain": "None forecast (0 mm). No umbrella needed. Source: met.no hourly forecast for Seoul (Open-Meteo hit its daily limit)"
+    },
+    "occasion": "Monday office / smart casual. Ordinary workday, no holiday",
+    "clothes": "Ivory cable knit with black tailoring: a quietly polished Monday look built from Suzy's chunky ivory cable knit and Hyojin's ivory cable top under black. Start with a fitted-but-not-tight ivory chunky cable-knit crewneck (a thin white tee underneath keeps it soft against the skin), loosely half-tucked into high-waisted black wool wide-leg trousers with a slim black belt. For the commute, wear a long black single-breasted wool coat buttoned against the breeze, with a soft sage-green wool scarf looped once as the colour accent. A relaxed black blazer can stay at your desk for meetings, as in Suzy's black-tailoring selfie. Bag: a slouchy tan suede shoulder bag, like Hyojin's, which warms up the black and ivory",
+    "jewelry": "Silver-led after yesterday's gold: small silver hoops, a steel watch, a slim silver bangle worn over the knit cuff and one thin gold ring to mix the metals. Skip the necklace so the cable texture does the work",
+    "shoes": "Black leather lace-up derby flats with charcoal ribbed socks. Black penny loafers work too",
+    "hair": "A loose high bun (soft top knot) with a few face-framing waves left out, like Suzy's mirror selfie. It stays tidy under the scarf in the breeze. Let the waves down after work",
+    "note": "Keep it to three tones (ivory, black and one sage accent) plus the tan bag. The chunky cable knit gives the black tailoring a soft, relaxed edge, so it feels modern rather than stiff. Indoors, the knit and trousers alone look finished.",
+    "celebrityRefs": [
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-14/suzy-1.jpg",
+        "caption": "Chunky ivory cable-knit crewneck with long soft waves, smiling behind a handwritten fan plaque (her Czech-trip photos, via Cosmopolitan Korea article 1877177, Feb 2025). The ivory cable knit for today"
+      },
+      {
+        "name": "Suzy",
+        "src": "images/2026-12-14/suzy-2.jpg",
+        "caption": "Oversized black tailored blazer over a white top, with a loose high bun and a mirror selfie (her Instagram, via Cosmopolitan Korea article 1877177, Feb 2025). The black tailoring over a light base, plus today's high-bun hair"
+      },
+      {
+        "name": "Hyojin Kong",
+        "src": "images/2026-12-14/hyojin-1.jpg",
+        "caption": "Ivory cable-knit top under a black pinafore dress, with a slouchy tan suede bucket bag and soft shoulder-length waves (Management SOOP Instagram, Sep 2024, via MK 11121185). The ivory cable + black pairing and the tan suede bag"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "weekday": "Sunday",
     "weather": {
